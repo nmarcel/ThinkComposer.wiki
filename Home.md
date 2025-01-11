@@ -84,39 +84,15 @@ Example of a beverage visually described, including precise details in a table:
 
 ## Samples ##
 
-Business / Productivity
-
-![Detailed Diagram](../Content/theme/conceptual/chart-and-pen_fx.jpg)
-
-Design / Solutions
-
-![Solution Diagram](../Content/theme/conceptual/little-boy-playing-with-plastic-cubes.jpg)
-
-Studies / Knowledge
-
-![Knowledge Map](../Content/theme/conceptual/university-student-working-in-library_fx.jpg)
-
-  
-  
-  
-
 ATM Processing  
 (Flowchart Domain)
 
-[![Flowchart](../Content/domuses/ThinkComposer-Domain-Flowchart-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Flowchart.png "ATM Processing")
-
-  
-  
-  
+![image](https://github.com/user-attachments/assets/7fdd7fae-51d5-420f-8228-afbf839cd32a)
 
 Banking Products & Customers  
 (Class Diagram Domain)
 
-[![Class Diagram](../Content/domuses/ThinkComposer-Domain-Class-Diagram-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Class-Diagram.png "Banking Products & Customers")
-
-  
-  
-  
+![image](https://github.com/user-attachments/assets/d11ee709-20d3-44ef-a8e9-a61af5ed21b0)
 
 Simplified Universe  
 (Custom Concept Mapping Domain)
