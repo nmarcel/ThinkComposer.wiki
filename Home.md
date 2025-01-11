@@ -84,91 +84,91 @@ Example of a beverage visually described, including precise details in a table:
 
 ## Samples ##
 
-ATM Processing  
+### ATM Processing  
 (Flowchart Domain)
 
 ![image](https://github.com/user-attachments/assets/84c2a86d-cea3-44f6-9584-4a7b74f0d437)
 
 
-Banking Products & Customers  
+### Banking Products & Customers  
 (Class Diagram Domain)
 
 ![image](https://github.com/user-attachments/assets/007bd913-2136-47d4-8fb3-baadcf6a59ad)
 
 
-Simplified Universe  
+### Simplified Universe  
 (Custom Concept Mapping Domain)
 
 ![image](https://github.com/user-attachments/assets/dda8c899-cc83-4ed0-bbf4-1a5194e8cd6e)
 
 
-Restaurant Requirements  
+### Restaurant Requirements  
 (Use Case Diagram Domain)
 
 ![image](https://github.com/user-attachments/assets/d3977655-2d55-4a0e-bb24-860d2a034be6)
 
 
-Purchase Order Placement  
+### Purchase Order Placement  
 (Sequence Diagram Domain)
 
 ![image](https://github.com/user-attachments/assets/c34086d8-15e0-4277-acb3-489b0f96bf30)
   
 
-Inventions Path  
+### Inventions Path  
 (Custom Timeline Domain)
 
 ![image](https://github.com/user-attachments/assets/9ad623a4-ded4-4436-86be-36aaf1719fd3)
   
 
-Production Process  
+### Production Process  
 (All-Purpose Domain)
 
 ![image](https://github.com/user-attachments/assets/b34e632e-c5a5-4574-a6ea-3900bfad4eb4)
   
 
-Simple Databases  
+### Simple Databases  
 (Data-Model Domain)
 
 ![image](https://github.com/user-attachments/assets/1b1cbb9e-e4b8-4631-97a4-e1e60fc4bbd1)
   
 
-Description of the ThinkComposer product  
+### Description of the ThinkComposer product  
 (Concept Mapping Domain)
 
 ![image](https://github.com/user-attachments/assets/1f5cf266-3611-44bd-bd5f-1f76b91ff7e0)
   
 
-Military Chain of Command  
+### Military Chain of Command  
 (Organizational Chart Domain)
 
 ![image](https://github.com/user-attachments/assets/591c1f45-2ae8-4edd-bacf-aa14ac6a6ecc)
   
 
-Favorite movies by decade  
+### Favorite movies by decade  
 (Timeline Domain)
 
 ![image](https://github.com/user-attachments/assets/40589106-7fd2-45c4-ad7a-4683eb0cbeb5) 
 
 
-Sci-Fi Universes and Media  
+### Sci-Fi Universes and Media  
 (Mind Mapping Domain)
 
 ![image](https://github.com/user-attachments/assets/94d1ed3e-6283-4c46-9b3d-f7962b909959)
   
 
-Model of a Company  
+### Model of a Company  
 (Business Model Domain)
 
 ![image](https://github.com/user-attachments/assets/b5743021-b071-480e-982b-a1bce77f4fd8)
   
 
-Tasty Hamburger Meal  
+### Tasty Hamburger Meal  
 (Custom Domain: Fast-Food Cuisine)
 
 ![image](https://github.com/user-attachments/assets/9c595e2f-d4d2-4394-b111-83a88f2b8aa8)
 
 
-British Monarchy  
+### British Monarchy  
 (Genealogy Tree Domain)
 
 ![image](https://github.com/user-attachments/assets/1eb2b6bb-b5d9-4b9b-91e1-07b11dce9ad3)
