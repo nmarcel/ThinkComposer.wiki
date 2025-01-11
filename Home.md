@@ -9,7 +9,7 @@
 ![image](https://github.com/user-attachments/assets/3dd6cdff-263f-45bc-bf95-645908e41418)
 
 ## Download ##
-Get the [Windows executable](http://instrumind.blob.core.windows.net/thinkcomposer/setup_imtc.exe)
+Get the [Windows executable](https://instrumind.blob.core.windows.net/thinkcomposer/setup_imtc.exe)
 
 (The [Microsoft .NET Framework 4.0 (full)](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=17851) must be preinstalled)
 
