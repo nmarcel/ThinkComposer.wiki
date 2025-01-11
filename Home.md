@@ -87,125 +87,91 @@ Example of a beverage visually described, including precise details in a table:
 ATM Processing  
 (Flowchart Domain)
 
-![image](https://github.com/user-attachments/assets/7fdd7fae-51d5-420f-8228-afbf839cd32a)
+![image](https://github.com/user-attachments/assets/84c2a86d-cea3-44f6-9584-4a7b74f0d437)
+
 
 Banking Products & Customers  
 (Class Diagram Domain)
 
-![image](https://github.com/user-attachments/assets/d11ee709-20d3-44ef-a8e9-a61af5ed21b0)
+![image](https://github.com/user-attachments/assets/007bd913-2136-47d4-8fb3-baadcf6a59ad)
+
 
 Simplified Universe  
 (Custom Concept Mapping Domain)
 
-[![Custom Concept Mapping](../Content/domuses/ThinkComposer-Domain-Concept-Map-Universe-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Concept-Map-Universe.png "Universe")
+![image](https://github.com/user-attachments/assets/dda8c899-cc83-4ed0-bbf4-1a5194e8cd6e)
 
-  
-  
-  
 
 Restaurant Requirements  
 (Use Case Diagram Domain)
 
-[![Use Case Diagram](../Content/domuses/ThinkComposer-Domain-Use-Case-Diagram-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Use-Case-Diagram.png "Restaurant Requirements")
+![image](https://github.com/user-attachments/assets/d3977655-2d55-4a0e-bb24-860d2a034be6)
 
-  
-  
-  
 
 Purchase Order Placement  
 (Sequence Diagram Domain)
 
-[![Sequence Diagram](../Content/domuses/ThinkComposer-Domain-Sequence-Diagram-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Sequence-Diagram.png "Purchase Order Placement")
-
-  
-  
+![image](https://github.com/user-attachments/assets/c34086d8-15e0-4277-acb3-489b0f96bf30)
   
 
 Inventions Path  
 (Custom Timeline Domain)
 
-[![Custom Concept Mapping](../Content/domuses/ThinkComposer-Domain-Timeline-Inventions-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Timeline-Inventions.png "Universe")
-
-  
-  
+![image](https://github.com/user-attachments/assets/9ad623a4-ded4-4436-86be-36aaf1719fd3)
   
 
 Production Process  
 (All-Purpose Domain)
 
-[![General Purpose Modeling](../Content/domuses/ThinkComposer-Domain-All-Purpose-lit.jpg)](../Content/domuses/ThinkComposer-Domain-All-Purpose.png "Production Process sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/b34e632e-c5a5-4574-a6ea-3900bfad4eb4)
   
 
 Simple Databases  
 (Data-Model Domain)
 
-[![Data Modeling](../Content/domuses/ThinkComposer-Domain-Data-Model-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Data-Model.jpg "Basic Data-Model sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/1b1cbb9e-e4b8-4631-97a4-e1e60fc4bbd1)
   
 
 Description of the ThinkComposer product  
 (Concept Mapping Domain)
 
-[![Concept Mapping](../Content/domuses/ThinkComposer-Domain-Concept-Mapping-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Concept-Mapping.jpg "Product Conceptualization sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/1f5cf266-3611-44bd-bd5f-1f76b91ff7e0)
   
 
 Military Chain of Command  
 (Organizational Chart Domain)
 
-[![Organization Chart](../Content/domuses/ThinkComposer-Domain-Organizational-Chart-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Organizational-Chart.jpg "Organizational Chart sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/591c1f45-2ae8-4edd-bacf-aa14ac6a6ecc)
   
 
 Favorite movies by decade  
 (Timeline Domain)
 
-[![Time Line](../Content/domuses/ThinkComposer-Domain-Timeline-lit.png)](../Content/domuses/ThinkComposer-Domain-Timeline.jpg "Movies Timeline sample")
+![image](https://github.com/user-attachments/assets/40589106-7fd2-45c4-ad7a-4683eb0cbeb5) 
 
-  
-  
-  
 
 Sci-Fi Universes and Media  
 (Mind Mapping Domain)
 
-[![Mind Mapping](../Content/domuses/ThinkComposer-Domain-Mind-Mapping-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Mind-Mapping.jpg "Fictional Universe sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/94d1ed3e-6283-4c46-9b3d-f7962b909959)
   
 
 Model of a Company  
 (Business Model Domain)
 
-[![Business Modeling](../Content/domuses/ThinkComposer-Domain-Business-Model-Canvas-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Business-Model-Canvas.jpg "Business Model sample")
-
-  
-  
+![image](https://github.com/user-attachments/assets/b5743021-b071-480e-982b-a1bce77f4fd8)
   
 
 Tasty Hamburger Meal  
 (Custom Domain: Fast-Food Cuisine)
 
-[![Custom Domain Model](../Content/domuses/ThinkComposer-Domain-FastFoodCuisine-lit.jpg)](../Content/domuses/ThinkComposer-Domain-FastFoodCuisine.jpg "Product Design sample")
+![image](https://github.com/user-attachments/assets/9c595e2f-d4d2-4394-b111-83a88f2b8aa8)
 
-  
-  
-  
 
 British Monarchy  
 (Genealogy Tree Domain)
 
-[![Genealogy Tree](../Content/domuses/ThinkComposer-Domain-Genealogy-lit.jpg)](../Content/domuses/ThinkComposer-Domain-Genealogy.jpg "Genealogy Tree sample")
+![image](https://github.com/user-attachments/assets/1eb2b6bb-b5d9-4b9b-91e1-07b11dce9ad3)
 
-
+---
 
