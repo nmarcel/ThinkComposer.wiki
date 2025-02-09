@@ -11,9 +11,9 @@
 
 ---
 ## Screenshots
-![instrumindthinkcomposer_screenshot_candybusiness](https://github.com/user-attachments/assets/64b88bfb-bbf5-4150-ace5-90e82f5d0119)
 ![thinkcomposer-scifi](https://github.com/user-attachments/assets/d67b3a07-3367-42d2-b347-ff7ba1e0596c)
 ![imtc-scsh](https://github.com/user-attachments/assets/6c8891ab-7bd7-407a-9a50-71a4f0849ec9)
+![instrumindthinkcomposer_screenshot_candybusiness](https://github.com/user-attachments/assets/64b88bfb-bbf5-4150-ace5-90e82f5d0119)
 
 ----
 ### Concept map sample: ###
