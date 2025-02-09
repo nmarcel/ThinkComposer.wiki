@@ -1,25 +1,26 @@
 # ThinkComposer #
 
-## Comprehensive concept mapping and diagramming software beyond the graphics! ##
+## Comprehensive concept mapping and diagramming software beyond the graphics!
 
+### Download: [Windows executable](https://instrumind.blob.core.windows.net/thinkcomposer/setup_imtc.exe)
+(The [Microsoft .NET Framework 4.0 (full)](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=17851) must be preinstalled)
+
+### Documentation: [Product Manual](http://instrumind.blob.core.windows.net/thinkcomposer/InstrumindThinkComposer_Manual.pdf)
+
+### Source Code: [Git repository](https://github.com/nmarcel/ThinkComposer.git)
+
+---
+## Screenshots
+![instrumindthinkcomposer_screenshot_candybusiness](https://github.com/user-attachments/assets/64b88bfb-bbf5-4150-ace5-90e82f5d0119)
+![thinkcomposer-scifi](https://github.com/user-attachments/assets/d67b3a07-3367-42d2-b347-ff7ba1e0596c)
+![imtc-scsh](https://github.com/user-attachments/assets/6c8891ab-7bd7-407a-9a50-71a4f0849ec9)
+
+----
 ### Concept map sample: ###
 ![image](https://github.com/user-attachments/assets/1d88068e-8419-4f57-8f5f-0930be5235c8)
 
 ### Process Diagram sample: ###
 ![image](https://github.com/user-attachments/assets/3dd6cdff-263f-45bc-bf95-645908e41418)
-
-## Download ##
-Get the [Windows executable](https://instrumind.blob.core.windows.net/thinkcomposer/setup_imtc.exe)
-
-(The [Microsoft .NET Framework 4.0 (full)](http://www.microsoft.com/download/en/details.aspx?displaylang=en&id=17851) must be preinstalled)
-
-## Documentation ##
-Learn from the [Product Manual](http://instrumind.blob.core.windows.net/thinkcomposer/InstrumindThinkComposer_Manual.pdf)
-
-## Source Code ##
-Access the [Git repository](https://github.com/nmarcel/ThinkComposer.git)
-
----
 
 ### Generate complete Reports from your Concept Maps ###
 Export the rich information of your Concept Maps as [PDF](http://instrumind.blob.core.windows.net/imtc-samples/Basic_ATM_Processing.pdf)/ [XPS](http://instrumind.blob.core.windows.net/imtc-samples/Basic_ATM_Processing.xps) documents.
